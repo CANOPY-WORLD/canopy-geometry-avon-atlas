@@ -9,6 +9,6 @@ Version **v1.0.0** contains the display data for the Bristol Avon catchment, the
 | `details`, `atlas`, `districts` | Vegetation, street furniture, distant views and map sheets |
 | `find`, `context`, `checks` | Search records, local labels and survey coverage |
 
-Use the [data endpoint](https://srst-by722.github.io/avon-catchment-geometry-atlas/) with matching index entries, or pin a commit from the [release tags](https://github.com/SRST-by722/avon-catchment-geometry-atlas/tags). Check the decoded length and SHA-256 before using a tile. The display includes inferred geometry. The terrain and water layers have been processed for visualisation.
+Use the [data endpoint](https://canopy-world.github.io/canopy-geometry-avon-atlas/) with matching index entries, or pin a commit from the [release tags](https://github.com/CANOPY-WORLD/canopy-geometry-avon-atlas/tags). Check the decoded length and SHA-256 before using a tile. The display includes inferred geometry. The terrain and water layers have been processed for visualisation.
 
 See [data credits and reuse](SOURCES.md) and the [complete methods and attribution record](https://github.com/SRST-by722/canopy-geometry-avon/blob/8bf3d6731232d2ceddaa46ed224e0e088914c4fd/SOURCES.md).
